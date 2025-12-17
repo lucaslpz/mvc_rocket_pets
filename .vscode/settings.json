@@ -1,0 +1,5 @@
+{
+    "python.linting.Enabled": true,
+    "python.linting.pylintEnabled": true
+
+}
