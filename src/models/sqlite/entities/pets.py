@@ -1,0 +1,17 @@
+"""Pets entity mapped to the pets table."""
+
+from sqlalchemy import Column, String, BIGINT
+from src.models.sqlite.settings.base import Base
+
+
+class PetsTable(Base):
+    """Represents a pet entity in the database."""
+
+    __tablename__ = "pets"
+
+    id = Column(BIGINT, primary_key=True)
+    name = Column(String, nullable=False)
+    type = Column(String, nullable=False)
+
+    def __repr__(self):
+        return f"Pets[name={self.name}, type={self.type}]"
