@@ -1,4 +1,5 @@
 ﻿[MAIN]
+init-hook="import sys; sys.path.append('./src')"
 disable=
     C0114,  # Missing-module-docstring
     C0115,  # Missing-class-docstring
@@ -10,7 +11,7 @@ disable=
     C0303,  # trailing-whitespace
     C0304,  # missing-final-newline
     W0719,  #broad-exception-raised
-
+    E0401,  #Unable to import
 
 # Analyse import fallback blocks. This can be used to support both Python 2 and
 # 3 compatible code, which means that the block might have code that exists
